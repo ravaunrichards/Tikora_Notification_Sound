@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "product": "Tikora Notifications Sound",
+  "items": [
+    {
+      "id": "aqua-arrival",
+      "name": "Aqua Arrival",
+      "category": "Messages",
+      "asset": "assets/audio/aqua-arrival.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "gentle-ping",
+      "name": "Gentle Ping",
+      "category": "Messages",
+      "asset": "assets/audio/gentle-ping.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "creator-note",
+      "name": "Creator Note",
+      "category": "Social",
+      "asset": "assets/audio/creator-note.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "community-bell",
+      "name": "Community Bell",
+      "category": "Social",
+      "asset": "assets/audio/community-bell.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "live-signal",
+      "name": "Live Signal",
+      "category": "Live",
+      "asset": "assets/audio/live-signal.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "gift-spark",
+      "name": "Gift Spark",
+      "category": "Social",
+      "asset": "assets/audio/gift-spark.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "reminder-bloom",
+      "name": "Reminder Bloom",
+      "category": "Reminders",
+      "asset": "assets/audio/reminder-bloom.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "quiet-alert",
+      "name": "Quiet Alert",
+      "category": "System",
+      "asset": "assets/audio/quiet-alert.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "priority-beacon",
+      "name": "Priority Beacon",
+      "category": "System",
+      "asset": "assets/audio/priority-beacon.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "soft-whisper",
+      "name": "Soft Whisper",
+      "category": "Messages",
+      "asset": "assets/audio/soft-whisper.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    }
+  ]
+}
