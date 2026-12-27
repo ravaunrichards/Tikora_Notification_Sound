@@ -1,9 +1,9 @@
-# Tikora Notifications Sound acceptance gates
+# Notification sound acceptance
 
-- [ ] Every catalog entry has an original, cleared, optimized media asset and metadata.
-- [ ] Preview and playback/rendering work on supported Android and web devices.
-- [ ] Select, favorite, reset, and persistence behavior pass signed-in and signed-out tests.
-- [ ] TIKORA shared-session integration verified; no separate login or duplicated account system.
-- [ ] Accessibility, reduced-motion, volume, mute, and error-state behavior verified as applicable.
-- [ ] Asset licensing, attribution, size, format, and performance checks pass.
-- [ ] CI, production build, deployment, and end-to-end acceptance pass.
+- Distinguish message, mention, live, creator, gift, reminder, and safety-critical categories.
+- Global mute, per-category mute, volume, quiet hours, and chosen sound preferences must be respected.
+- Notification playback is never a substitute for the visible notification or accessibility announcement.
+- Avoid duplicate playback when events are retried; event IDs should be idempotent in the consuming app.
+- All audio assets are original, tested at safe loudness, short, and clearly licensed.
+- Catalog entries stay `planned` until actual files are committed and QA passes.
+- Host app integration must use existing TIKORA account/session and notification event system.
